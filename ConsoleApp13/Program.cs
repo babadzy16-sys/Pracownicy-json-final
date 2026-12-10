@@ -171,4 +171,4 @@ void ZapiszPracownikow()
     }
 }
 
-public record Pracownik(string Imie, string Nazwisko, int Wiek, bool CzyZatrudniony, string Stanowisko); 
+
